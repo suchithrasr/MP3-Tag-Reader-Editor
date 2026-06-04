@@ -1,0 +1,8 @@
+mp3tag
+a.out
+*.o
+temp.mp3
+*_backup.mp3
+.DS_Store
+*.swp
+.vscode/
